@@ -122,6 +122,7 @@ La vidéo sera téléchargée dans le dossier où tu te trouves.
 | Étape | Linux | Windows |
 |-------|-------|---------|
 | Installe `yt-dlp` | via pipx | télécharge le .exe |
+| Installe `ffmpeg` | via ton gestionnaire de paquets | télécharge ffmpeg.exe (fusion vidéo + audio) |
 | Installe `secretstorage` | via pip | — |
 | Crée la commande `youtube` | alias dans .zshrc / .bashrc | fichier youtube.bat |
 | Ajoute au PATH | automatique | automatique |
@@ -147,6 +148,7 @@ La vidéo sera téléchargée dans le dossier où tu te trouves.
 ## 📦 Dépendances
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) — l'outil qui fait le téléchargement
+- [ffmpeg](https://ffmpeg.org/) — fusionne la vidéo et l'audio en un seul fichier
 
 ---
 

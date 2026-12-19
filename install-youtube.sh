@@ -17,6 +17,12 @@ pipx install yt-dlp
 echo "✅ yt-dlp installé"
 echo ""
 
+# Étape 2b - Installer ffmpeg (fusion vidéo + audio)
+echo "🎬 Installation de ffmpeg..."
+sudo apt install ffmpeg -y
+echo "✅ ffmpeg installé"
+echo ""
+
 # Étape 3 - Installer secretstorage
 echo "📦 Étape 3 : Installation de secretstorage..."
 pip install secretstorage --break-system-packages
@@ -40,7 +46,7 @@ fi
 if grep -q 'alias youtube=' "$CONFIG_FILE"; then
     echo "⚠️  L'alias existe déjà dans $CONFIG_FILE"
 else
-    echo 'alias youtube="yt-dlp --extractor-args \"youtube:player_client=android\""' >> "$CONFIG_FILE"
+    echo 'alias youtube="yt-dlp"' >> "$CONFIG_FILE"
     echo "✅ Alias ajouté dans $CONFIG_FILE"
 fi
 
